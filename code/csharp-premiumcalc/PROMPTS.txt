@@ -1,0 +1,20 @@
+# Copilot Demo Prompts
+
+## Forklare kode
+- "Explain this file in simple terms"
+- "Summarize side effects (DB, IO, global state)"
+- "Generate docstrings for all methods"
+
+## Skrive tester
+- "Write JUnit tests for this class" (Java)
+- "Write xUnit (C#) tests for this class" (C#)
+- "Suggest edge cases for premium calculation"
+
+## Refaktorering
+- "Refactor this method for clarity, keep behavior identical"
+- "Extract helper methods with meaningful names"
+- "Add XML/JavaDoc comments"
+
+## Ekstra
+- "Suggest invariants that should always hold"
+- "What are potential risks if I change the discount formula?"
